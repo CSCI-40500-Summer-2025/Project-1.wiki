@@ -15,7 +15,7 @@ Daniel locks catering 12 hours before the event and needs an up-to-date CSV he c
 2. **As Daniel**, I want plus-ones counted in a separate column **so the** headcount for food is exact.  
 3. **As Daniel**, I need a timestamp on the export **so that** vendors know it’s the final list.
 
-### Scenario 4 – Consolidating Volunteer RSVP CSVs Mid-Week ✏️ (owner: teammate D*)
+## Scenario 4 – Consolidating Volunteer RSVP CSVs Mid-Week ✏️ (*owner: teammate D*)
 Wednesday evening, Daniel gets three separate CSV files from co-organizers with updated volunteer RSVPs and needs to merge them into the system without double-counting anyone.
 
 ###User Stories
