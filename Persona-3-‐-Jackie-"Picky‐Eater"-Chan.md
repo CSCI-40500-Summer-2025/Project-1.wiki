@@ -11,8 +11,8 @@
 Jackie has a busy life where she need to connect with many people. She wants to be able to communicate with hosts and guests in one place.
 
 ### User Stories  
-1. **As Jackie**, I want to be able to leave suggestions **so I can** communicate suggestions, with fellow guests, to help hosts plan.  
+1. **As Jackie**, I want to be able to leave suggestions, with fellow guests, **so I can** help hosts plan.  
 2. **As Jackie**, I want to be able to communicate allergies/red flags with hosts **so I can** save time on communication.  
-3. **As Jackie**, I want to be able to talk to other guests **so I can** walk into the event knowing that I know somebody there. 
+3. **As Jackie**, I want to be able to communicate with other guests **so I can** know who is going.  
 
 ---
