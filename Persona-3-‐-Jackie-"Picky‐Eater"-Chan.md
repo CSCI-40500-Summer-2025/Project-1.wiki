@@ -1,5 +1,5 @@
 # Persona 3 – Jackie “Picky-Eater” Chan
-*Age 30 · New York, NY · Food Instagrammer*
+*Age 30 · New York, NY · Social Media Food Influencer*
 
 | Attribute | Snapshot |
 |-----------|----------|
