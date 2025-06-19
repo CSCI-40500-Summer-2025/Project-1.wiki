@@ -4,7 +4,7 @@
 | Attribute | Snapshot |
 |-----------|----------|
 | **Bio** | Likes to try different cuisines in different places but happens to have some preferences and allergies to take care of. |
-| **Goals** | ⚡ Share ideas with host <br>⚡ Make food allergies/serious red flags known to host <br>⚡ Connect with fellow guests before event.|
+| **Goals** | ⚡ Share ideas with host <br>⚡ Make food allergies/serious red flags known to host <br>⚡ Connect with fellow guests before event|
 | **Frustrations** | ❌ Communication barrier between hosts and guests. <br>❌ Difficulty connecting with fellow guests before an event. <br>❌ Has to be very vocal about food allergies for the sake of their health. |
 
 ## Scenario 3 – Communication with Hosts and Guests ✏️ (*owner: teammate C*)
